@@ -4,3 +4,4 @@
 *.json
 quick/
 fertilizer_recommendation.csv
+__pycache__/
