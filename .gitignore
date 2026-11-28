@@ -1,0 +1,6 @@
+.venv/
+*.npz
+*.sqlite3
+*.json
+quick/
+fertilizer_recommendation.csv
